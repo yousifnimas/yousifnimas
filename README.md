@@ -58,7 +58,7 @@
 ! SECONDARY:       MQL5 Tutor • Freelance AI & Web Developer
 ! PROJECTS:        50+ Published on GitHub
 
-
+```diff
 
 
 <!--
